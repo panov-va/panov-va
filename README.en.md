@@ -110,4 +110,6 @@ I joined as a developer and wrote the first version of the product. Today I own 
 
 ## 📊 GitHub
 
+Seven years in the company's private repositories: 5700+ commits, 1700+ pull requests and 1600+ reviews.
+
 <img src="/github-metrics.svg" alt="GitHub metrics" width="100%">

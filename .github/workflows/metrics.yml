@@ -15,7 +15,7 @@ jobs:
           user: panov-va
           filename: github-metrics.svg
           template: classic
-          base: header, activity
+          base: header
           config_timezone: Europe/Moscow
           config_display: large
           repositories_affiliations: owner, collaborator, organization_member
